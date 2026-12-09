@@ -5,6 +5,8 @@ Tool Windows quét liên tục TikTok · Facebook Reels · YouTube Shorts, dùng
 ## Tải về
 Vào mục **[Releases](../../releases/latest)** → tải `RadaVid_Setup_x.y.z.exe` → cài đặt.
 
+📘 **Hướng dẫn cài đặt & sử dụng (Excel):** [RadaVid_HuongDan.xlsx](../../releases/latest/download/RadaVid_HuongDan.xlsx)
+
 ## Bản quyền
 Cần key bản quyền để sử dụng. Mua / gia hạn key tại bot Telegram **@mmoappstore_bot**
 (mở RadaVid → Copy mã máy → gửi cho bot → nhận key `RDVD.…` → dán vào RadaVid → Kích hoạt).
